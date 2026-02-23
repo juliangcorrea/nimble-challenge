@@ -6,6 +6,7 @@ const BASE_URL =
 const CANDIDATE = {
   uuid: "a21b4fcc-0484-4ccf-bf21-e61427c59c99",
   candidateId: "74113722005",
+  applicationId: "77820325005",
 };
 
 export default function App() {
@@ -56,8 +57,9 @@ export default function App() {
         },
         body: JSON.stringify({
           uuid: CANDIDATE.uuid,
-          candidateId: CANDIDATE.candidateId,
+          applicationId: CANDIDATE.applicationId,
           jobId: jobId,
+          candidateId: CANDIDATE.candidateId,
           repoUrl: repoUrl,
         }),
       }
